@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lighthouse Keeper's Last Lamp</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage-wrap">
+  <header id="title-bar">
+    <h1>The Lighthouse Keeper's Last Lamp</h1>
+    <p id="objective">The storm is coming. Light the lamp before the mail boat reaches the rocks.</p>
+  </header>
+  <section id="stage" aria-label="Game scene">
+    <div id="scene"></div>
+    <div id="walker" aria-hidden="true"></div>
+    <div id="verb-line" aria-live="polite">Look around the cottage.</div>
+  </section>
+  <section id="dialogue" aria-live="polite">
+    <span id="speaker">Mara</span>
+    <p id="line">One more night. One more light. Let's get to it.</p>
+  </section>
+  <section id="inventory-bar">
+    <span id="inventory-label">Satchel</span>
+    <ul id="inventory"></ul>
+    <button id="restart" type="button">Restart night</button>
+  </section>
+  <footer id="hint-bar">Click to walk · click a glowing thing to use it · click a satchel item, then a thing, to combine</footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
